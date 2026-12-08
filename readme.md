@@ -46,6 +46,7 @@ Python
 Jupyter Notebook
 Goal
 ```
-
+```
 The goal of this repository is to build practical knowledge of AWS Machine Learning services, understand end-to-end ML workflows, and explore how to automate and manage ML infrastructure using Infrastructure as Code (Terraform).
 This repository will be updated as I continue learning and experimenting with new AWS Machine Learning services and technologies.
+```
