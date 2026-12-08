@@ -10,9 +10,10 @@ Amazon S3 Integration – Managing datasets and storing ML artifacts.
 Model Training and Deployment – Training machine learning models and deploying them on AWS.
 AWS ML Pipelines – Exploring machine learning workflows and automation.
 MLOps and Automation – Learning ML lifecycle management and infrastructure automation using Terraform.
-Repository Structure
-1. Terraform Scripts and AWS Infrastructure
 
+Repository Structure:
+
+1. Terraform Scripts and AWS Infrastructure:
 aws-machine-learning-lab/
 │
 ├── 01-sagemaker-notebook-instance/
